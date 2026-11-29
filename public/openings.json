@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-29",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 48,
+  "totalReportedByApi": 46,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -25,22 +25,6 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Cloud",
-      "experience": "8 - 12 years",
-      "skills": [
-        "Python",
-        "Bash",
-        "SQL",
-        "ETL",
-        "ELT"
-      ],
-      "jobCode": "T500-30637",
-      "url": "https://talent500.com/jobs/costco/data-reliability-engineer-hyderabad-T500-30637/"
-    },
-    {
-      "title": "Data Reliability Engineer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Cloud",
       "experience": "5 - 8 years",
       "skills": [
         "Python",
@@ -53,35 +37,20 @@
       "url": "https://talent500.com/jobs/costco/data-reliability-engineer-hyderabad-T500-30638/"
     },
     {
-      "title": "IT Reliability and Incident Lead",
+      "title": "Data Reliability Engineer",
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Cloud",
-      "experience": "5 - 8 years",
+      "experience": "8 - 12 years",
       "skills": [
-        "SQL",
-        "Javascript",
         "Python",
-        "Incident Management"
+        "Bash",
+        "SQL",
+        "ETL",
+        "ELT"
       ],
-      "jobCode": "T500-24989",
-      "url": "https://talent500.com/jobs/costco/it-reliability-incident-lead-hyderabad-T500-24989/"
-    },
-    {
-      "title": "Platform Engineer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Cloud",
-      "experience": "5 - 8 years",
-      "skills": [
-        "GitHub",
-        "Github",
-        "Oracle Golden Gate",
-        "OracleGoldenGate",
-        "Golden Gate"
-      ],
-      "jobCode": "T500-30087",
-      "url": "https://talent500.com/jobs/costco/platform-engineer-oracle-golden-gate-hyderabad-T500-30087/"
+      "jobCode": "T500-30637",
+      "url": "https://talent500.com/jobs/costco/data-reliability-engineer-hyderabad-T500-30637/"
     },
     {
       "title": "Platform Engineer",
@@ -98,6 +67,22 @@
       ],
       "jobCode": "T500-29953",
       "url": "https://talent500.com/jobs/costco/platform-engineer-hyderabad-T500-29953/"
+    },
+    {
+      "title": "Platform Engineer",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Cloud",
+      "experience": "5 - 8 years",
+      "skills": [
+        "GitHub",
+        "Github",
+        "Oracle Golden Gate",
+        "OracleGoldenGate",
+        "Golden Gate"
+      ],
+      "jobCode": "T500-30087",
+      "url": "https://talent500.com/jobs/costco/platform-engineer-oracle-golden-gate-hyderabad-T500-30087/"
     },
     {
       "title": "Release Manager - SAP Platform",
@@ -144,8 +129,8 @@
         "Java",
         "Python"
       ],
-      "jobCode": "T500-30517",
-      "url": "https://talent500.com/jobs/costco/bi-engineer-level-3-power-bi-tableau-hyderabad-T500-30517/"
+      "jobCode": "T500-29267",
+      "url": "https://talent500.com/jobs/costco/bi-engineer-level-3-power-bi-tableau-hyderabad-T500-29267/"
     },
     {
       "title": "BI Engineer Level 3",
@@ -160,8 +145,8 @@
         "Java",
         "Python"
       ],
-      "jobCode": "T500-29267",
-      "url": "https://talent500.com/jobs/costco/bi-engineer-level-3-power-bi-tableau-hyderabad-T500-29267/"
+      "jobCode": "T500-30517",
+      "url": "https://talent500.com/jobs/costco/bi-engineer-level-3-power-bi-tableau-hyderabad-T500-30517/"
     },
     {
       "title": "BI Platform Engineer",
@@ -296,22 +281,6 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "GCP",
-        "SQL",
-        "Python",
-        "Pyspark",
-        "Vertex AI"
-      ],
-      "jobCode": "T500-29963",
-      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
-    },
-    {
-      "title": "Data Scientist",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
       "experience": "12 - 15 years",
       "skills": [
         "GCP",
@@ -340,6 +309,22 @@
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-30088/"
     },
     {
+      "title": "Data Scientist",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "8 - 12 years",
+      "skills": [
+        "GCP",
+        "SQL",
+        "Python",
+        "Pyspark",
+        "Vertex AI"
+      ],
+      "jobCode": "T500-29963",
+      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
+    },
+    {
       "title": "Engineering Manager - GDX",
       "location": "Hyderabad",
       "type": "Full-time",
@@ -354,22 +339,6 @@
       ],
       "jobCode": "T500-27873",
       "url": "https://talent500.com/jobs/costco/engineering-manager-gdx-hyderabad-T500-27873/"
-    },
-    {
-      "title": "Global Reporting Engineering Manager",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "12 - 16 years",
-      "skills": [
-        "GCP",
-        "Java",
-        "Python",
-        "BigQuery",
-        "Big Query"
-      ],
-      "jobCode": "T500-29270",
-      "url": "https://talent500.com/jobs/costco/global-reporting-engineering-manager-data-engineering-hyderabad-T500-29270/"
     },
     {
       "title": "Manager - SAP",
@@ -546,22 +515,6 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Engineering",
-      "experience": "6 - 8 years",
-      "skills": [
-        "C#",
-        ".Net Core",
-        "CICD",
-        "Jenkins",
-        "Github Actions"
-      ],
-      "jobCode": "T500-26065",
-      "url": "https://talent500.com/jobs/costco/senior-software-engineer-c-net-core-hyderabad-T500-26065/"
-    },
-    {
-      "title": "Software Engineer- Level 2B",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
       "experience": "4 - 8 years",
       "skills": [
         "C#",
@@ -572,6 +525,22 @@
       ],
       "jobCode": "T500-28726",
       "url": "https://talent500.com/jobs/costco/software-engineer-3-c-net-core-hyderabad-T500-28726/"
+    },
+    {
+      "title": "Software Engineer- Level 2B",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "6 - 8 years",
+      "skills": [
+        "C#",
+        ".Net Core",
+        "CICD",
+        "Jenkins",
+        "Github Actions"
+      ],
+      "jobCode": "T500-26065",
+      "url": "https://talent500.com/jobs/costco/senior-software-engineer-c-net-core-hyderabad-T500-26065/"
     },
     {
       "title": "Software Engineer- Level 3",
@@ -712,8 +681,8 @@
         "Jenkins",
         "Github Actions"
       ],
-      "jobCode": "T500-28727",
-      "url": "https://talent500.com/jobs/costco/software-engineer-3-c-net-core-hyderabad-T500-28727/"
+      "jobCode": "T500-28728",
+      "url": "https://talent500.com/jobs/costco/quality-engineer-level-2a-hyderabad-T500-28728/"
     },
     {
       "title": "Quality Engineer- Level 2A",
@@ -728,8 +697,8 @@
         "Jenkins",
         "Github Actions"
       ],
-      "jobCode": "T500-28728",
-      "url": "https://talent500.com/jobs/costco/quality-engineer-level-2a-hyderabad-T500-28728/"
+      "jobCode": "T500-28727",
+      "url": "https://talent500.com/jobs/costco/software-engineer-3-c-net-core-hyderabad-T500-28727/"
     },
     {
       "title": "SAP GRC",
