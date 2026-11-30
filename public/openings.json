@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-11-29",
+  "verifiedAt": "2026-11-30",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 46,
+  "totalReportedByApi": 47,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -25,22 +25,6 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Cloud",
-      "experience": "5 - 8 years",
-      "skills": [
-        "Python",
-        "Bash",
-        "SQL",
-        "ETL",
-        "ELT"
-      ],
-      "jobCode": "T500-30638",
-      "url": "https://talent500.com/jobs/costco/data-reliability-engineer-hyderabad-T500-30638/"
-    },
-    {
-      "title": "Data Reliability Engineer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Cloud",
       "experience": "8 - 12 years",
       "skills": [
         "Python",
@@ -51,6 +35,22 @@
       ],
       "jobCode": "T500-30637",
       "url": "https://talent500.com/jobs/costco/data-reliability-engineer-hyderabad-T500-30637/"
+    },
+    {
+      "title": "Data Reliability Engineer",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Cloud",
+      "experience": "5 - 8 years",
+      "skills": [
+        "Python",
+        "Bash",
+        "SQL",
+        "ETL",
+        "ELT"
+      ],
+      "jobCode": "T500-30638",
+      "url": "https://talent500.com/jobs/costco/data-reliability-engineer-hyderabad-T500-30638/"
     },
     {
       "title": "Platform Engineer",
@@ -275,6 +275,19 @@
       ],
       "jobCode": "T500-30225",
       "url": "https://talent500.com/jobs/costco/engineer-sap-linux-hyderabad-T500-30225/"
+    },
+    {
+      "title": "Recruitment Specialist",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Design",
+      "experience": "4 - 6 years",
+      "skills": [
+        "Sourcing",
+        "IT Recruitment"
+      ],
+      "jobCode": "T500-29868",
+      "url": "https://talent500.com/jobs/costco/recruitment-specialist-hyderabad-T500-29868/"
     },
     {
       "title": "Data Scientist",
@@ -681,8 +694,8 @@
         "Jenkins",
         "Github Actions"
       ],
-      "jobCode": "T500-28728",
-      "url": "https://talent500.com/jobs/costco/quality-engineer-level-2a-hyderabad-T500-28728/"
+      "jobCode": "T500-28727",
+      "url": "https://talent500.com/jobs/costco/software-engineer-3-c-net-core-hyderabad-T500-28727/"
     },
     {
       "title": "Quality Engineer- Level 2A",
@@ -697,8 +710,8 @@
         "Jenkins",
         "Github Actions"
       ],
-      "jobCode": "T500-28727",
-      "url": "https://talent500.com/jobs/costco/software-engineer-3-c-net-core-hyderabad-T500-28727/"
+      "jobCode": "T500-28728",
+      "url": "https://talent500.com/jobs/costco/quality-engineer-level-2a-hyderabad-T500-28728/"
     },
     {
       "title": "SAP GRC",
