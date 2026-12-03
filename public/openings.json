@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 48,
+  "totalReportedByApi": 45,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -83,22 +83,6 @@
       ],
       "jobCode": "T500-29953",
       "url": "https://talent500.com/jobs/costco/platform-engineer-hyderabad-T500-29953/"
-    },
-    {
-      "title": "Release Manager - SAP Platform",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Cloud",
-      "experience": "15 - 20 years",
-      "skills": [
-        "SAP TM",
-        "SAP Transport Management",
-        "SAP Charm",
-        "Change Request Management",
-        "Project Management"
-      ],
-      "jobCode": "T500-30227",
-      "url": "https://talent500.com/jobs/costco/release-manager-sap-platform-hyderabad-T500-30227/"
     },
     {
       "title": "BI Engineer Level 2b",
@@ -294,6 +278,22 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Engineering",
+      "experience": "8 - 12 years",
+      "skills": [
+        "GCP",
+        "SQL",
+        "Python",
+        "Pyspark",
+        "Vertex AI"
+      ],
+      "jobCode": "T500-29963",
+      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
+    },
+    {
+      "title": "Data Scientist",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
       "experience": "12 - 15 years",
       "skills": [
         "GCP",
@@ -320,22 +320,6 @@
       ],
       "jobCode": "T500-30088",
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-30088/"
-    },
-    {
-      "title": "Data Scientist",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "GCP",
-        "SQL",
-        "Python",
-        "Pyspark",
-        "Vertex AI"
-      ],
-      "jobCode": "T500-29963",
-      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
     },
     {
       "title": "Engineering Manager - GDX",
@@ -384,35 +368,6 @@
       ],
       "jobCode": "T500-30228",
       "url": "https://talent500.com/jobs/costco/sap-basis-engineer-hyderabad-T500-30228/"
-    },
-    {
-      "title": "SAP Change Manager",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 15 years",
-      "skills": [
-        "Solman",
-        "SAP Change Management",
-        "CHARM"
-      ],
-      "jobCode": "T500-30338",
-      "url": "https://talent500.com/jobs/costco/sap-change-manager-hyderabad-T500-30338/"
-    },
-    {
-      "title": "SAP FICO Functional Analyst",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "10 - 15 years",
-      "skills": [
-        "SAP Finance Consultant",
-        "SAP FICO",
-        "S4 HANA",
-        "HANA"
-      ],
-      "jobCode": "T500-30336",
-      "url": "https://talent500.com/jobs/costco/sap-fico-functional-analyst-hyderabad-T500-30336/"
     },
     {
       "title": "SAP PI - CI Engineer",
