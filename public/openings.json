@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-05",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 46,
+  "totalReportedByApi": 48,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -83,6 +83,22 @@
       ],
       "jobCode": "T500-29953",
       "url": "https://talent500.com/jobs/costco/platform-engineer-hyderabad-T500-29953/"
+    },
+    {
+      "title": "Release Manager - SAP Platform",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Cloud",
+      "experience": "8 - 15 years",
+      "skills": [
+        "SAP TM",
+        "SAP Transport Management",
+        "Cutover",
+        "Cutover Management",
+        "Implementation"
+      ],
+      "jobCode": "T500-30227",
+      "url": "https://talent500.com/jobs/costco/release-manager-sap-platform-hyderabad-T500-30227/"
     },
     {
       "title": "BI Engineer Level 2b",
@@ -368,6 +384,20 @@
       ],
       "jobCode": "T500-30228",
       "url": "https://talent500.com/jobs/costco/sap-basis-engineer-hyderabad-T500-30228/"
+    },
+    {
+      "title": "SAP Change Manager",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "8 - 15 years",
+      "skills": [
+        "Solman",
+        "SAP Change Management",
+        "CHARM"
+      ],
+      "jobCode": "T500-30338",
+      "url": "https://talent500.com/jobs/costco/sap-change-manager-hyderabad-T500-30338/"
     },
     {
       "title": "SAP FICO Functional Analyst",
