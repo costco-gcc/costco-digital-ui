@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-06",
+  "verifiedAt": "2026-12-07",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 48,
+  "totalReportedByApi": 47,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -181,27 +181,11 @@
       "url": "https://talent500.com/jobs/costco/data-engineer-hyderabad-T500-29307/"
     },
     {
-      "title": "Data Engineer 3",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Data",
-      "experience": "8 - 12 years",
-      "skills": [
-        "GCP",
-        "Python",
-        "BigQuery",
-        "Big Query",
-        "Data Engineer"
-      ],
-      "jobCode": "T500-30154",
-      "url": "https://talent500.com/jobs/costco/data-engineer-level-3-hyderabad-T500-30154/"
-    },
-    {
       "title": "Data Engineer Level 2b",
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Data",
-      "experience": "8 - 12 years",
+      "experience": "4 - 6 years",
       "skills": [
         "GCP",
         "Java",
@@ -294,6 +278,22 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Engineering",
+      "experience": "8 - 12 years",
+      "skills": [
+        "GCP",
+        "SQL",
+        "Python",
+        "Pyspark",
+        "Vertex AI"
+      ],
+      "jobCode": "T500-29963",
+      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
+    },
+    {
+      "title": "Data Scientist",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
       "experience": "12 - 15 years",
       "skills": [
         "GCP",
@@ -320,22 +320,6 @@
       ],
       "jobCode": "T500-30088",
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-30088/"
-    },
-    {
-      "title": "Data Scientist",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "GCP",
-        "SQL",
-        "Python",
-        "Pyspark",
-        "Vertex AI"
-      ],
-      "jobCode": "T500-29963",
-      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
     },
     {
       "title": "Engineering Manager - GDX",
