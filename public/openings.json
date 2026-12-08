@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-08",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 47,
+  "totalReportedByApi": 46,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -278,22 +278,6 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "GCP",
-        "SQL",
-        "Python",
-        "Pyspark",
-        "Vertex AI"
-      ],
-      "jobCode": "T500-29963",
-      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
-    },
-    {
-      "title": "Data Scientist",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
       "experience": "12 - 15 years",
       "skills": [
         "GCP",
@@ -322,20 +306,20 @@
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-30088/"
     },
     {
-      "title": "Engineering Manager - GDX",
+      "title": "Data Scientist",
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Engineering",
-      "experience": "15 - 25 years",
+      "experience": "8 - 12 years",
       "skills": [
-        ".Net",
-        "Java",
-        "C#",
+        "GCP",
+        "SQL",
         "Python",
-        "Node"
+        "Pyspark",
+        "Vertex AI"
       ],
-      "jobCode": "T500-27873",
-      "url": "https://talent500.com/jobs/costco/engineering-manager-gdx-hyderabad-T500-27873/"
+      "jobCode": "T500-29963",
+      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
     },
     {
       "title": "Manager - SAP",
@@ -352,6 +336,21 @@
       ],
       "jobCode": "T500-30226",
       "url": "https://talent500.com/jobs/costco/manager-sap-lucknow-T500-30226/"
+    },
+    {
+      "title": "Payroll & Compliance Specialist",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "7 - 10 years",
+      "skills": [
+        "Payroll",
+        "Payroll Processing",
+        "Payroll Management",
+        "Statutory Compliances"
+      ],
+      "jobCode": "T500-29423",
+      "url": "https://talent500.com/jobs/costco/payroll-compliance-specialist-hyderabad-T500-29423/"
     },
     {
       "title": "SAP Basis Engineer",
@@ -538,22 +537,6 @@
       ],
       "jobCode": "T500-28726",
       "url": "https://talent500.com/jobs/costco/software-engineer-3-c-net-core-hyderabad-T500-28726/"
-    },
-    {
-      "title": "Software Engineer- Level 2B",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "6 - 8 years",
-      "skills": [
-        "C#",
-        ".Net Core",
-        "CICD",
-        "Jenkins",
-        "Github Actions"
-      ],
-      "jobCode": "T500-26065",
-      "url": "https://talent500.com/jobs/costco/senior-software-engineer-c-net-core-hyderabad-T500-26065/"
     },
     {
       "title": "Software Engineer- Level 3",
