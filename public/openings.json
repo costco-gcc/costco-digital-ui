@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 46,
+  "totalReportedByApi": 45,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -278,6 +278,22 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Engineering",
+      "experience": "8 - 12 years",
+      "skills": [
+        "GCP",
+        "SQL",
+        "Python",
+        "Pyspark",
+        "Vertex AI"
+      ],
+      "jobCode": "T500-29963",
+      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
+    },
+    {
+      "title": "Data Scientist",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
       "experience": "12 - 15 years",
       "skills": [
         "GCP",
@@ -306,22 +322,6 @@
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-30088/"
     },
     {
-      "title": "Data Scientist",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "GCP",
-        "SQL",
-        "Python",
-        "Pyspark",
-        "Vertex AI"
-      ],
-      "jobCode": "T500-29963",
-      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
-    },
-    {
       "title": "Manager - SAP",
       "location": "Hyderabad",
       "type": "Full-time",
@@ -336,21 +336,6 @@
       ],
       "jobCode": "T500-30226",
       "url": "https://talent500.com/jobs/costco/manager-sap-lucknow-T500-30226/"
-    },
-    {
-      "title": "Payroll & Compliance Specialist",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "7 - 10 years",
-      "skills": [
-        "Payroll",
-        "Payroll Processing",
-        "Payroll Management",
-        "Statutory Compliances"
-      ],
-      "jobCode": "T500-29423",
-      "url": "https://talent500.com/jobs/costco/payroll-compliance-specialist-hyderabad-T500-29423/"
     },
     {
       "title": "SAP Basis Engineer",
