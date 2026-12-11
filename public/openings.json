@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-11",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
   "totalReportedByApi": 44,
@@ -67,22 +67,6 @@
       ],
       "jobCode": "T500-30087",
       "url": "https://talent500.com/jobs/costco/platform-engineer-oracle-golden-gate-hyderabad-T500-30087/"
-    },
-    {
-      "title": "Platform Engineer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Cloud",
-      "experience": "5 - 8 years",
-      "skills": [
-        "Terraform",
-        "GitHub",
-        "Shell",
-        "Python",
-        "Linux"
-      ],
-      "jobCode": "T500-29953",
-      "url": "https://talent500.com/jobs/costco/platform-engineer-hyderabad-T500-29953/"
     },
     {
       "title": "Release Manager - SAP Platform",
@@ -522,6 +506,22 @@
       ],
       "jobCode": "T500-28724",
       "url": "https://talent500.com/jobs/costco/senior-software-engineer-c-net-core-hyderabad-T500-28724/"
+    },
+    {
+      "title": "Finance Analyst",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Finance",
+      "experience": "6 - 10 years",
+      "skills": [
+        "Account Payable",
+        "AP",
+        "General Ledger",
+        "GL",
+        "Taxation"
+      ],
+      "jobCode": "T500-31477",
+      "url": "https://talent500.com/jobs/costco/finance-analyst-hyderabad-T500-31477/"
     },
     {
       "title": "Finance Analyst",
