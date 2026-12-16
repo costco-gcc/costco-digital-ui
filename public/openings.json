@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-15",
+  "verifiedAt": "2026-12-16",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 44,
+  "totalReportedByApi": 42,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -113,8 +113,8 @@
         "Java",
         "Python"
       ],
-      "jobCode": "T500-30517",
-      "url": "https://talent500.com/jobs/costco/bi-engineer-level-3-power-bi-tableau-hyderabad-T500-30517/"
+      "jobCode": "T500-29267",
+      "url": "https://talent500.com/jobs/costco/bi-engineer-level-3-power-bi-tableau-hyderabad-T500-29267/"
     },
     {
       "title": "BI Engineer Level 3",
@@ -129,8 +129,8 @@
         "Java",
         "Python"
       ],
-      "jobCode": "T500-29267",
-      "url": "https://talent500.com/jobs/costco/bi-engineer-level-3-power-bi-tableau-hyderabad-T500-29267/"
+      "jobCode": "T500-30517",
+      "url": "https://talent500.com/jobs/costco/bi-engineer-level-3-power-bi-tableau-hyderabad-T500-30517/"
     },
     {
       "title": "BI Platform Engineer",
@@ -367,22 +367,6 @@
       "url": "https://talent500.com/jobs/costco/sap-pi-ci-engineer-hyderabad-T500-30335/"
     },
     {
-      "title": "SAP S4 HANA Fiori Developer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "10 - 15 years",
-      "skills": [
-        "SAP UI5",
-        "UI5",
-        "SAP Fiori",
-        "Fiori",
-        "SAP S4 HANA"
-      ],
-      "jobCode": "T500-30327",
-      "url": "https://talent500.com/jobs/costco/sap-s4-hana-fiori-developer-hyderabad-T500-30327/"
-    },
-    {
       "title": "Software Engineer",
       "location": "Hyderabad",
       "type": "Full-time",
@@ -616,22 +600,6 @@
       ],
       "jobCode": "T500-28725",
       "url": "https://talent500.com/jobs/costco/senior-software-engineer-c-net-core-hyderabad-T500-28725/"
-    },
-    {
-      "title": "Quality Assurance Analyst",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Quality",
-      "experience": "10 - 15 years",
-      "skills": [
-        "SAP",
-        "SAP ERP",
-        "ERP",
-        "SAP FICO",
-        "FICO"
-      ],
-      "jobCode": "T500-30324",
-      "url": "https://talent500.com/jobs/costco/quality-assurance-analyst-sap-hyderabad-T500-30324/"
     },
     {
       "title": "Quality Engineer- Level 2A",
