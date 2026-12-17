@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-17",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 42,
+  "totalReportedByApi": 32,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -67,22 +67,6 @@
       ],
       "jobCode": "T500-30087",
       "url": "https://talent500.com/jobs/costco/platform-engineer-oracle-golden-gate-hyderabad-T500-30087/"
-    },
-    {
-      "title": "Release Manager - SAP Platform",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Cloud",
-      "experience": "8 - 15 years",
-      "skills": [
-        "SAP TM",
-        "SAP Transport Management",
-        "Cutover",
-        "Cutover Management",
-        "Implementation"
-      ],
-      "jobCode": "T500-30227",
-      "url": "https://talent500.com/jobs/costco/release-manager-sap-platform-hyderabad-T500-30227/"
     },
     {
       "title": "BI Engineer Level 2b",
@@ -213,22 +197,6 @@
       "url": "https://talent500.com/jobs/costco/quality-engineer-data-analytics-hyderabad-T500-30707/"
     },
     {
-      "title": "Engineer - SAP Linux",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Design",
-      "experience": "8 - 15 years",
-      "skills": [
-        "Ansible",
-        "Puppet",
-        "Red Hat",
-        "Red Hat Linux",
-        "RHEL"
-      ],
-      "jobCode": "T500-30225",
-      "url": "https://talent500.com/jobs/costco/engineer-sap-linux-hyderabad-T500-30225/"
-    },
-    {
       "title": "Recruitment Specialist",
       "location": "Hyderabad",
       "type": "Full-time",
@@ -290,83 +258,6 @@
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-30088/"
     },
     {
-      "title": "Manager - SAP",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "15 - 20 years",
-      "skills": [
-        "SAP HANA",
-        "HANA",
-        "S/4 HANA",
-        "Platform",
-        "Platform Engineering"
-      ],
-      "jobCode": "T500-30226",
-      "url": "https://talent500.com/jobs/costco/manager-sap-lucknow-T500-30226/"
-    },
-    {
-      "title": "SAP Basis Engineer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "10 - 15 years",
-      "skills": [
-        "SAP Basis",
-        "SAP HANA",
-        "HANA",
-        "S/4 HANA",
-        "ECC"
-      ],
-      "jobCode": "T500-30228",
-      "url": "https://talent500.com/jobs/costco/sap-basis-engineer-hyderabad-T500-30228/"
-    },
-    {
-      "title": "SAP Change Manager",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 15 years",
-      "skills": [
-        "Solman",
-        "SAP Change Management",
-        "CHARM"
-      ],
-      "jobCode": "T500-30338",
-      "url": "https://talent500.com/jobs/costco/sap-change-manager-hyderabad-T500-30338/"
-    },
-    {
-      "title": "SAP FICO Functional Analyst",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "10 - 15 years",
-      "skills": [
-        "SAP Finance Consultant",
-        "SAP FICO",
-        "S4 HANA",
-        "HANA"
-      ],
-      "jobCode": "T500-30336",
-      "url": "https://talent500.com/jobs/costco/sap-fico-functional-analyst-hyderabad-T500-30336/"
-    },
-    {
-      "title": "SAP PI - CI Engineer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "10 - 15 years",
-      "skills": [
-        "SAP PI",
-        "SAP Platform Integration",
-        "Cloud Platform Integration",
-        "SAP CPI",
-        "CPI"
-      ],
-      "jobCode": "T500-30335",
-      "url": "https://talent500.com/jobs/costco/sap-pi-ci-engineer-hyderabad-T500-30335/"
-    },
-    {
       "title": "Software Engineer",
       "location": "Hyderabad",
       "type": "Full-time",
@@ -394,22 +285,6 @@
       ],
       "jobCode": "T500-30373",
       "url": "https://talent500.com/jobs/costco/software-engineer-fullstack-hyderabad-T500-30373/"
-    },
-    {
-      "title": "Software Engineer - MLOps",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "GCP",
-        "MLOps",
-        "Vertex AI",
-        "Vertex",
-        "Python"
-      ],
-      "jobCode": "T500-29448",
-      "url": "https://talent500.com/jobs/costco/software-engineer-mlops-hyderabad-T500-29448/"
     },
     {
       "title": "Software Engineer 2 - MLOps",
@@ -632,38 +507,6 @@
       ],
       "jobCode": "T500-28728",
       "url": "https://talent500.com/jobs/costco/quality-engineer-level-2a-hyderabad-T500-28728/"
-    },
-    {
-      "title": "SAP GRC",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Security",
-      "experience": "7 - 15 years",
-      "skills": [
-        "Risk Analysis",
-        "Risk Assessment",
-        "Risk Management",
-        "ARM",
-        "Access Request Management"
-      ],
-      "jobCode": "T500-30229",
-      "url": "https://talent500.com/jobs/costco/sap-grc-lucknow-T500-30229/"
-    },
-    {
-      "title": "SAP Security Engineer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Security",
-      "experience": "8 - 15 years",
-      "skills": [
-        "SAP HANA",
-        "S/4 HANA",
-        "HANA",
-        "SAP ECC",
-        "ECC"
-      ],
-      "jobCode": "T500-30230",
-      "url": "https://talent500.com/jobs/costco/sap-security-engineer-hyderabad-T500-30230/"
     }
   ]
 }
