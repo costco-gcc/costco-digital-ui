@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-17",
+  "verifiedAt": "2026-12-18",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 32,
+  "totalReportedByApi": 31,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -270,21 +270,6 @@
       ],
       "jobCode": "T500-29586",
       "url": "https://talent500.com/jobs/costco/software-engineer-ai-computer-vision-hyderabad-T500-29586/"
-    },
-    {
-      "title": "Software Engineer - Fullstack",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "Angular",
-        ".NET",
-        "Java",
-        "Javascript"
-      ],
-      "jobCode": "T500-30373",
-      "url": "https://talent500.com/jobs/costco/software-engineer-fullstack-hyderabad-T500-30373/"
     },
     {
       "title": "Software Engineer 2 - MLOps",
