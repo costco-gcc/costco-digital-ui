@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-21",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 31,
+  "totalReportedByApi": 36,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -258,6 +258,53 @@
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-30088/"
     },
     {
+      "title": "SAP FICO Functional Analyst",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "10 - 15 years",
+      "skills": [
+        "SAP Finance Consultant",
+        "SAP FICO",
+        "S4 HANA",
+        "HANA"
+      ],
+      "jobCode": "T500-30336",
+      "url": "https://talent500.com/jobs/costco/sap-fico-functional-analyst-hyderabad-T500-30336/"
+    },
+    {
+      "title": "SAP PI - CI Engineer",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "10 - 15 years",
+      "skills": [
+        "SAP PI",
+        "SAP Platform Integration",
+        "Cloud Platform Integration",
+        "SAP CPI",
+        "CPI"
+      ],
+      "jobCode": "T500-30335",
+      "url": "https://talent500.com/jobs/costco/sap-pi-ci-engineer-hyderabad-T500-30335/"
+    },
+    {
+      "title": "SAP S4 HANA Fiori Developer",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "10 - 15 years",
+      "skills": [
+        "SAP UI5",
+        "UI5",
+        "SAP Fiori",
+        "Fiori",
+        "SAP S4 HANA"
+      ],
+      "jobCode": "T500-30327",
+      "url": "https://talent500.com/jobs/costco/sap-s4-hana-fiori-developer-hyderabad-T500-30327/"
+    },
+    {
       "title": "Software Engineer",
       "location": "Hyderabad",
       "type": "Full-time",
@@ -270,6 +317,21 @@
       ],
       "jobCode": "T500-29586",
       "url": "https://talent500.com/jobs/costco/software-engineer-ai-computer-vision-hyderabad-T500-29586/"
+    },
+    {
+      "title": "Software Engineer - Fullstack",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "8 - 12 years",
+      "skills": [
+        "Angular",
+        ".NET",
+        "Java",
+        "Javascript"
+      ],
+      "jobCode": "T500-30373",
+      "url": "https://talent500.com/jobs/costco/software-engineer-fullstack-hyderabad-T500-30373/"
     },
     {
       "title": "Software Engineer 2 - MLOps",
@@ -460,6 +522,22 @@
       ],
       "jobCode": "T500-28725",
       "url": "https://talent500.com/jobs/costco/senior-software-engineer-c-net-core-hyderabad-T500-28725/"
+    },
+    {
+      "title": "Quality Assurance Analyst",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Quality",
+      "experience": "10 - 15 years",
+      "skills": [
+        "SAP",
+        "SAP ERP",
+        "ERP",
+        "SAP FICO",
+        "FICO"
+      ],
+      "jobCode": "T500-30324",
+      "url": "https://talent500.com/jobs/costco/quality-assurance-analyst-sap-hyderabad-T500-30324/"
     },
     {
       "title": "Quality Engineer- Level 2A",
