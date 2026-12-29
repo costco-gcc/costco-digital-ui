@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2026-12-29",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 41,
+  "totalReportedByApi": 42,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -272,6 +272,22 @@
       ],
       "jobCode": "T500-29963",
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
+    },
+    {
+      "title": "Data Scientist Manager",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
+      "experience": "12 - 18 years",
+      "skills": [
+        "GCP",
+        "AWS",
+        "Azure",
+        "Data Scientist",
+        "Data Science"
+      ],
+      "jobCode": "T500-31845",
+      "url": "https://talent500.com/jobs/costco/data-scientist-manager-mlops-hyderabad-T500-31845/"
     },
     {
       "title": "Manager - SAP",
