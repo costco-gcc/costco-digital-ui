@@ -1,8 +1,8 @@
 {
-  "verifiedAt": "2026-12-30",
+  "verifiedAt": "2026-12-31",
   "source": "https://talent500.com/jobs/costco/",
   "api": "https://prod-warmachine.talent500.co/api/v3/jobs/search/",
-  "totalReportedByApi": 42,
+  "totalReportedByApi": 41,
   "openings": [
     {
       "title": "Software Engineer - AI - Innovation Engineering",
@@ -230,6 +230,22 @@
       "location": "Hyderabad",
       "type": "Full-time",
       "category": "Engineering",
+      "experience": "8 - 12 years",
+      "skills": [
+        "GCP",
+        "SQL",
+        "Python",
+        "Pyspark",
+        "Vertex AI"
+      ],
+      "jobCode": "T500-29963",
+      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
+    },
+    {
+      "title": "Data Scientist",
+      "location": "Hyderabad",
+      "type": "Full-time",
+      "category": "Engineering",
       "experience": "12 - 15 years",
       "skills": [
         "GCP",
@@ -256,22 +272,6 @@
       ],
       "jobCode": "T500-30088",
       "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-30088/"
-    },
-    {
-      "title": "Data Scientist",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "GCP",
-        "SQL",
-        "Python",
-        "Pyspark",
-        "Vertex AI"
-      ],
-      "jobCode": "T500-29963",
-      "url": "https://talent500.com/jobs/costco/data-scientist-3-vertex-ai-hyderabad-T500-29963/"
     },
     {
       "title": "Data Scientist Manager",
@@ -367,20 +367,6 @@
       ],
       "jobCode": "T500-30327",
       "url": "https://talent500.com/jobs/costco/sap-s4-hana-fiori-developer-hyderabad-T500-30327/"
-    },
-    {
-      "title": "Software Engineer",
-      "location": "Hyderabad",
-      "type": "Full-time",
-      "category": "Engineering",
-      "experience": "8 - 12 years",
-      "skills": [
-        "Python",
-        "GCP",
-        "Computer Vision"
-      ],
-      "jobCode": "T500-29586",
-      "url": "https://talent500.com/jobs/costco/software-engineer-ai-computer-vision-hyderabad-T500-29586/"
     },
     {
       "title": "Software Engineer - Fullstack",
